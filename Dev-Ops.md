@@ -1,1 +1,0 @@
-This resource wrapper will contain a list of Dev Ops related How To's
